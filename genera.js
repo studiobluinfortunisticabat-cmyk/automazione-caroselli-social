@@ -67,6 +67,6 @@ ${c.slide.map((s, i) => `<div class="s chiara"><div class="n">${String(i + 1).pa
   for (let i = 0; i < el.length; i++) await el[i].screenshot({ path: path.join(out, `slide_${String(i + 1).padStart(2, '0')}.png`) });
   await p.pdf({ path: path.join(out, `${c.id}.pdf`), width: '1080px', height: '1350px', printBackground: true });
   const d = c.didascalie;
-  fs.writeFileSync(path.join(out, 'testi.md'), `# ${c.id}\n\nStato: BOZZA DA APPROVARE\n\n` + Object.entries(d).map(([s, t]) => `## ${s}\n\n${t}\n`).join('\n') + (c.note ? `\n## Da verificare\n\n${c.note.map(n => '- ' + n).join('\n')}\n` : ''));
+  fs.writeFileSync(path.join(out, 'testi.md'), `# ${c.id}\n\nStato: ${c.stato || 'BOZZA DA APPROVARE'}\n\n` + Object.entries(d).map(([s, t]) => `## ${s}\n\n${t}\n`).join('\n') + (c.note ? `\n## Da verificare\n\n${c.note.map(n => '- ' + n).join('\n')}\n` : ''));
   await b.close(); console.log(`${el.length} slide in ${out}`);
 })();

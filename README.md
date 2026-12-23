@@ -27,5 +27,5 @@ Se un testo non sta nella slide, il generatore si ferma e indica quale.
 
 ## Stato
 
-- "Incidente con lesioni" (`G06`): bozza da approvare.
+- "Incidente con lesioni" (`G06`): approvato il 23/12/2026, da programmare.
 - Pubblicazione automatica: non ancora attiva, manca il collegamento a Buffer.
