@@ -1,0 +1,21 @@
+{
+ "id": "G06_incidente-con-lesioni",
+ "copertina": {"occhiello": "Infortunistica stradale", "titolo": "Incidente\ncon lesioni", "fascia1": "Il percorso", "fascia2": "del risarcimento"},
+ "etichetta": "Passo",
+ "slide": [
+  {"titolo": "Prima di tutto, la salute", "testo": "Fatti visitare subito, anche se il dolore sembra lieve. **Segui le cure** e fai annotare ogni disturbo: la salute viene prima della pratica."},
+  {"titolo": "Raccogli i documenti", "testo": "Referti, esami, ricevute, foto e dati dei testimoni. **Conserva tutto in ordine**: serve a ricostruire che cosa è successo e con quali conseguenze."},
+  {"titolo": "La richiesta di risarcimento", "testo": "Si presenta all'assicurazione descrivendo **dinamica, danni e lesioni**. Una richiesta completa aiuta a evitare integrazioni e rallentamenti."},
+  {"titolo": "La fine delle cure", "testo": "Di norma le conseguenze si valutano quando le condizioni sono **guarite o stabilizzate**. Per questo avere fretta può essere un errore."},
+  {"titolo": "La visita\nmedico-legale", "testo": "Il medico legale valuta le lesioni e gli eventuali **postumi permanenti**. È un passaggio centrale: arrivaci con la documentazione completa."},
+  {"titolo": "L'offerta e la negoziazione", "testo": "L'offerta va **capita prima di essere accettata**. Se non è adeguata al caso, si può discutere e, quando serve, valutare altre strade."}
+ ],
+ "chiusura": {"titolo": "Un percorso,\nnon una sola\n**pratica.**", "testo": "Ogni passaggio prepara il successivo. Conoscerli ti aiuta a non farti trovare impreparato.", "cta1": "Salva questo carosello", "cta2": "Hai dubbi sul tuo caso? Scrivimi"},
+ "didascalie": {
+  "Instagram": "Hai subito un incidente con lesioni e non sai cosa succede adesso?\n\nIl percorso del risarcimento, un passo alla volta:\n1️⃣ La salute prima di tutto\n2️⃣ La raccolta dei documenti\n3️⃣ La richiesta di risarcimento\n4️⃣ La fine delle cure\n5️⃣ La visita medico-legale\n6️⃣ L'offerta e la negoziazione\n\nOgni caso ha tempi e caratteristiche proprie, e va valutato per quello che è realmente successo.\n\n📌 Salva il carosello: potrebbe servire a te o a qualcuno che conosci.\n✉️ Hai dubbi sul tuo caso? Scrivimi in DM.\n\n#infortunisticastradale #incidentestradale #risarcimentodanni #dannoallapersona #barletta #puglia #studioprimi",
+  "Facebook": "Dopo un incidente con lesioni una delle domande più frequenti è: \"E adesso cosa succede?\"\n\nNel carosello trovi le fasi principali del percorso, spiegate in modo semplice: dalle prime cure alla visita medico-legale, fino all'offerta e alla negoziazione.\n\nCondividilo con chi potrebbe averne bisogno. E se hai dubbi sul tuo caso, scrivimi.\n\nMassimo Alfarano — Studio Primi, Barletta\nwww.studioprimi.it\n\n#infortunisticastradale #risarcimentodanni #barletta",
+  "LinkedIn": "Un risarcimento per lesioni non comincia con l'offerta dell'assicurazione. Comincia molto prima: dalle cure, dalla documentazione, da una richiesta completa.\n\nHo riassunto in un documento da sfogliare le fasi principali del percorso. Sapere cosa viene dopo aiuta ad affrontarlo con più lucidità e meno fretta.\n\n#InfortunisticaStradale #RisarcimentoDanni #DannoAllaPersona",
+  "TikTok": "Incidente con lesioni: cosa succede dopo? 6 passi spiegati semplice 👇 #incidente #assicurazione #risarcimento #consigli #barletta"
+ },
+ "note": ["Passo 4: valutazione dopo guarigione o stabilizzazione. Regola generale, da confermare con la prassi dello studio.", "Passo 6: \"altre strade\" è volutamente generico. Confermare la formulazione."]
+}
