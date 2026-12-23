@@ -28,4 +28,5 @@ Se un testo non sta nella slide, il generatore si ferma e indica quale.
 ## Stato
 
 - "Incidente con lesioni" (`G06`): approvato, uscita confermata martedì 5 gennaio 2027 alle 18:30 sui 4 social. Da programmare in Buffer.
-- Pubblicazione automatica: non ancora attiva, manca il collegamento a Buffer.
+- "6 fasi di una pratica" (`G10`): bozza da approvare.
+- Buffer: collegato, per ora solo con LinkedIn. Mancano Facebook, Instagram e TikTok.

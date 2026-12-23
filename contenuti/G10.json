@@ -1,0 +1,22 @@
+{
+ "id": "G10_fasi-di-una-pratica",
+ "stato": "BOZZA DA APPROVARE",
+ "copertina": {"occhiello": "Infortunistica stradale", "numero": "6", "titolo": "Fasi di\nuna pratica", "fascia1": "Da incidente", "fascia2": "a risarcimento"},
+ "etichetta": "Fase",
+ "slide": [
+  {"titolo": "L'ascolto del caso", "testo": "Si parte da **cosa è successo davvero**: dinamica, danni, persone coinvolte. Ogni incidente è diverso e va capito prima di muoversi."},
+  {"titolo": "L'analisi dei documenti", "testo": "Foto, constatazione, eventuali verbali, referti, preventivi. Si verifica **cosa c'è e cosa manca**, per ricostruire il caso con precisione."},
+  {"titolo": "Il coordinamento", "testo": "Carrozziere, perito, medico, medico legale, legale: secondo il caso possono servire figure diverse. **Un unico riferimento** aiuta a non perdersi."},
+  {"titolo": "La valutazione del danno", "testo": "Danno al veicolo, lesioni, spese sostenute: ogni voce va **esaminata e documentata**. Senza basi solide è difficile negoziare bene."},
+  {"titolo": "La negoziazione", "testo": "Richiesta, confronto con l'assicurazione, esame dell'offerta. Negoziare non è chiedere di più: è **sostenere il caso con elementi concreti**."},
+  {"titolo": "La definizione", "testo": "Se l'offerta è adeguata, si può chiudere con un accordo. Altrimenti si valutano i passi successivi. **La decisione finale resta tua.**"}
+ ],
+ "chiusura": {"titolo": "Prima capire,\npoi **negoziare.**", "testo": "Tempi e passaggi cambiano da caso a caso. Il metodo no: conoscere bene la situazione prima di decidere.", "cta1": "Salva questo carosello", "cta2": "Hai dubbi sul tuo caso? Scrivimi"},
+ "didascalie": {
+  "Instagram": "Cosa succede davvero dentro una pratica di risarcimento?\n\nDa fuori si vede solo l'inizio e la fine: l'incidente e l'offerta. In mezzo c'è un lavoro fatto di fasi:\n1️⃣ L'ascolto del caso\n2️⃣ L'analisi dei documenti\n3️⃣ Il coordinamento\n4️⃣ La valutazione del danno\n5️⃣ La negoziazione\n6️⃣ La definizione\n\nTempi e passaggi cambiano da caso a caso, ma saltare una fase può pesare su quelle successive.\n\n📌 Salva il carosello: potrebbe esserti utile.\n✉️ Hai dubbi sul tuo caso? Scrivimi in DM.\n\n#infortunisticastradale #incidentestradale #risarcimentodanni #sinistrostradale #barletta #puglia #studioprimi",
+  "Facebook": "Molti pensano che una pratica di risarcimento sia una richiesta all'assicurazione e l'attesa di un'offerta.\n\nIn realtà ci sono diverse fasi: capire il caso, analizzare i documenti, coordinare le persone giuste, valutare il danno, negoziare e solo alla fine decidere.\n\nNel carosello le trovi tutte, spiegate in modo semplice. Condividilo con chi potrebbe averne bisogno. E se hai dubbi sul tuo caso, scrivimi.\n\nMassimo Alfarano — Studio Primi, Barletta\nwww.studioprimi.it\n\n#infortunisticastradale #risarcimentodanni #barletta",
+  "LinkedIn": "Una pratica di risarcimento si vede quasi sempre dall'esterno: un incidente, poi un'offerta.\n\nQuello che conta sta in mezzo. Ascolto, analisi dei documenti, coordinamento tra professionisti, valutazione del danno, negoziazione. Ogni fase sostiene la successiva.\n\nIn oltre vent'anni di infortunistica stradale ho maturato una convinzione: prima di negoziare bisogna conoscere a fondo il caso. Ho riassunto le 6 fasi in un documento da sfogliare.\n\n#InfortunisticaStradale #RisarcimentoDanni #Negoziazione",
+  "TikTok": "Cosa succede dentro una pratica di risarcimento? Le 6 fasi spiegate semplice 👇 #incidente #assicurazione #risarcimento #consigli #barletta"
+ },
+ "note": ["Le 6 fasi sono ricavate dal piano editoriale: confermare che corrispondano al metodo di lavoro dello studio.", "Fase 3: confermare che lo studio coordini tutte le figure elencate e che si possa parlare di \"unico riferimento\"."]
+}

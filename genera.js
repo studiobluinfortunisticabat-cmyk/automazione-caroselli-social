@@ -59,7 +59,7 @@ ${c.slide.map((s, i) => `<div class="s chiara"><div class="n">${String(i + 1).pa
     const f = r('.fin'); if (f && f.bottom - o.top > 710) e.push('chiusura troppo lunga');
     const h = s.querySelector('.cop'); if (h && h.firstElementChild.getBoundingClientRect().top - o.top < 180) e.push('titolo copertina troppo lungo');
     for (const x of s.querySelectorAll('.pill')) if (x.getBoundingClientRect().right > 1010) e.push('fascia troppo lunga');
-    const fh = s.querySelector('.fin h2'); if (fh) { const g = document.createRange(); g.selectNodeContents(fh); if (g.getBoundingClientRect().right > 830) e.push('titolo di chiusura sopra la barra rossa'); }
+    const fh = s.querySelector('.fin h2'); if (fh) { const g = document.createRange(); g.selectNodeContents(fh); if (g.getBoundingClientRect().right > 790) e.push('titolo di chiusura sopra la barra rossa'); }
     for (const x of s.querySelectorAll('h1,h2,p')) if (x.scrollWidth > x.clientWidth) e.push('parola troppo larga');
     return e.map(m => `slide ${i + 1}: ${m}`); }));
   if (err.length) { console.error(err.join('\n')); await b.close(); process.exit(1); }
