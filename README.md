@@ -1,0 +1,1 @@
+# automazione-caroselli-social
